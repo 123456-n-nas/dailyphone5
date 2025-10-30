@@ -1,0 +1,213 @@
+/* === إعدادات أساسية لجميع العناصر === */
+* {
+    margin: 0;              /* إزالة الهامش الافتراضي لجميع العناصر */
+    padding: 0;             /* إزالة الحشو الافتراضي لجميع العناصر */
+    box-sizing: border-box; /* تضمين الحشو والحدود ضمن أبعاد العنصر */
+    font-family: Arial, sans-serif; /* الخط الأساسي للموقع */
+}
+
+body {
+    scroll-behavior: smooth;   /* التمرير السلس عند الضغط على روابط التنقل */
+    background: linear-gradient(rgb(151, 188, 243) 0%, rgb(190, 209, 240) 100%); /* لون خلفية الصفحة */
+}
+
+/* === الهيدر والشعار === */
+header {
+    background-color: #72b1f5;           /* لون خلفية الهيدر */
+    padding: 15px 30px;                  /* مسافة داخلية حول المحتوى */
+    display: flex;                        /* استخدام Flexbox لترتيب العناصر */
+    justify-content: space-between;       /* توزيع المسافات بين الشعار والقائمة */
+    align-items: center;                  /* محاذاة عمودية للعناصر داخل الهيدر */
+    position: sticky;                     /* يثبت الهيدر عند التمرير */
+    top: 0;                               /* مسافة الهيدر من الأعلى */
+    z-index: 1000;                        /* للتأكد من ظهوره فوق العناصر الأخرى */
+    box-shadow: 0 2px 5px rgba(247, 245, 245, 0.76); /* ظل خفيف أسفل الهيدر
+}
+
+ header .logo {
+    display: flex;           ترتيب الشعار والصورة أفقياً */
+    align-items: center;     /* محاذاة رأسية للعناصر */
+    gap: 10px;             /* مسافة بين الصورة والنص */
+
+}
+
+header .logo img {
+    width: 60px;             /* عرض الصورة */
+    height: 60px;            /* ارتفاع الصورة */
+}
+header .logo h2 {
+    color: #ffffff;
+    list-style-type: none;
+}
+header .logo h2:hover {
+    color: #f80a0a;
+}
+
+
+
+header nav ul {
+    background-color: #72b1f5;
+    list-style: none;        /* إزالة علامات القوائم الافتراضية */
+    display: flex;           /* ترتيب عناصر القائمة أفقياً */
+    gap: 25px;               /* مسافة بين الروابط */
+}
+
+header nav ul li a {
+    text-decoration: #1569c7;   /* إزالة الخط السفلي للروابط */ 
+    color:rgb(0, 0, 0);             /* لون النص */
+    font-weight: bold;       /* جعل النص عريض */
+    transition: color 1.3s;  
+   list-style-type: none;
+   padding: 0px;
+   margin : 0px;
+  
+}
+
+header nav ul li a:hover {
+    color: #ff0000;
+    list-style-type: none;
+    padding: 0%;
+    margin: 0px;          /* تغيير اللون عند تمرير الفأرة */
+}
+
+#header-desc p {
+  background-color: #89baf3; /* لون خلفية خفيف */
+  text-align:justify;
+   position: fixed;
+    z-index: 1000;     
+  padding: 10px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #000000;
+}
+
+/* === الأقسام الرئيسية === */
+.section {
+    padding: 60px 60px;      /* مسافة داخلية من الأعلى والأسفل */
+    text-align: center;      /* محاذاة النصوص في الوسط */
+}
+
+/* الرئيسية */
+#home h2 {
+    color: #fdfdfd;          /* لون العنوان أحمر */
+    font-size: 2.5em;        /* حجم الخط كبير */
+    margin-bottom: 10px;     /* مسافة أسفل العنوان */
+}
+
+#home p {
+    color: #ffffff;          /* لون الفقرة أخضر */
+    font-size: 2.5em;        /* حجم الخط متوسط */
+}
+
+/* === المعارض (سامسونج وآيفون) === */
+.grid-container {
+    display: grid;                       /* استخدام Grid لتوزيع الصور */
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); /* أعمدة قابلة للتكيف */
+    gap: 20px;                           /* مسافة بين الصور */
+    margin-top: 30px;                     /* مسافة أعلى المعرض */
+}
+
+.grid-container img {
+    width: 100%;                          /* تجعل الصورة تملأ العنصر */
+    height: auto;                         /* ارتفاع تلقائي للحفاظ على النسبة */
+    border-radius: 12px;                  /* حواف دائرية للصورة */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* ظل للصورة */
+    cursor: pointer;                      /* شكل مؤشر عند المرور */
+    transition: transform 0.3s, box-shadow 0.3s; /* تأثير التحريك والظل عند المرور */
+}
+
+.grid-container img:hover {
+    transform: scale(1.05);               /* تكبير الصورة قليلاً عند المرور */
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3); /* تكبير الظل عند المرور */
+}
+
+/* === صفحة About === */
+#about h2 {
+    color: #1e3a8a;           /* لون العنوان أحمر */
+    font-size: 2em;           /* حجم الخط */
+    margin-bottom: 20px;      /* مسافة أسفل العنوان */
+}
+
+#about p {
+    font-size: 1.2em;         /* حجم الخط للفقرة */
+    color: #000000;              /* لون النص */
+    max-width: 800px;         /* الحد الأقصى للعرض */
+    margin: 0 auto;           /* محاذاة الفقرة في الوسط */
+    line-height: 1.6;         /* ارتفاع الأسطر لتسهيل القراءة */
+}
+
+/* === الفوتر === */
+footer {
+    background-color: #72b1f5;           /* لون خلفية الهيدر */
+                     /* لون الخلفية */
+    padding: 25px;                               /* مسافة داخلية */
+    text-align: center;                          /* محاذاة المحتوى في الوسط */
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.1);     /* ظل خفيف أعلى الفوتر */
+}
+
+footer .social-links a {
+    margin: 0 12px;                             /* مسافة بين الروابط */
+    text-decoration: none;                       /* إزالة الخط السفلي */
+    color: #000000;                             /* لون أزرق للروابط */
+    font-weight: bold;                           /* جعل النص عريض */
+    transition: color 0.3s;                      /* تأثير تغير اللون عند المرور */
+}
+
+footer .social-links a:hover {
+    color: #ff0000;                             /* تغيير اللون عند المرور */
+}
+
+footer .social-links span {
+    margin-left: 15px;                           /* مسافة من اليسار للنص */
+    font-weight: bold;                            /* جعل النص عريض */
+}
+
+/* === Modal لتفاصيل الصورة === */
+.modal {
+    display: none;                             /* مخفي افتراضياً */
+    position: fixed;                            /* ثابت على الشاشة */
+    z-index: 10000;                             /* فوق جميع العناصر */
+    left: 0; top: 0; width: 100%; height: 100%; /* تغطية كامل الشاشة */
+    background-color: rgba(0,0,0,0.8);          /* خلفية داكنة نصف شفافة */
+    justify-content: center;                     /* محاذاة المحتوى أفقياً */
+    align-items: center;                         /* محاذاة المحتوى عمودياً */
+    flex-direction:  column-reverse;                      /* ترتيب المحتوى عمودي */
+    padding: 20px;                               /* مسافة داخلية */
+}
+
+.modal img {
+    max-width: 400px;                             /* الحد الأقصى لعرض الصورة */
+    width: 90%;                                   /* عرض نسبي للتكيف */
+    border-radius: 12px;                          /* حواف دائرية */
+    margin-bottom: 15px;                          /* مسافة أسفل الصورة */
+}
+
+.modal h2.modal-name {
+    color: #ff0000;                              /* لون اسم الهاتف */
+    margin-bottom: 10px;                          /* مسافة أسفل الاسم */
+}
+
+.modal p.modal-price {
+    color: #008000;                              /* لون السعر أخضر */
+    font-weight: bold;                             /* النص عريض */
+    margin-bottom: 5px;                            /* مسافة أسفل السعر */
+}
+
+.modal p.modal-desc {
+    color: #ffffff;                               /* لون الوصف أبيض */
+    margin-bottom: 15px;                          /* مسافة أسفل الوصف */
+}
+
+.modal .close {
+    position: absolute;                           /* تحديد مكان زر الإغلاق */
+    top: 20px; right: 30px;                       /* المسافة من الأعلى واليمين */
+    color: #fff;                                  /* لون × أبيض */
+    font-size: 45px;                              /* حجم كبير للزر */
+    font-weight: bold;                             /* نص عريض */
+    cursor: pointer;                               /* شكل المؤشر عند المرور */
+    transition: color 0.3s;                        /* تأثير تغير اللون عند المرور */
+}
+
+.modal .close:hover {
+    color: #ff0000;                               /* تغيير اللون عند المرور */
+}
